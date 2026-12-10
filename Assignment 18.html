@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            color:white ;
+            background-color: rgb(0, 13, 255);
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <h1 align="center" bgcolor="blue">ABC College Admission 2026</h1></header>
+    <br>
+    <main>
+    <h3 align="center">Courses and Fees</h3>
+    <table border="1" cellspacing="0" cellpadding="5" width="500" align="center">
+        <caption align="center">Available Courses</caption>
+        <tr>
+            <th align="center">Courses</th>
+             <th align="center">Seats</th>
+              <th align="center">Fees</th>
+        </tr>
+        <tr>
+            <td>B.Tech CSE</td>
+            <td>120</td>
+            <td>&#8377 90,000</td>
+        </tr>
+        <tr>
+            <td>BCA</td>
+             <td>60</td>
+              <td>&#8377 45,000</td>
+        </tr>
+    </table>
+    <form  style=" max-width: 500px; margin: 20px auto;">
+        <br>
+        <fieldset>
+            <legend>Application Form</legend>
+        <label for="username">Name:</label>
+        <br>
+        <input type="text">
+        <br><br>
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" id="email">
+        <br><br>
+        <label for="couses">Courses:</label>
+        <br>
+        <select name="course" id="course" style="background-color:rgb(247, 247, 247)";>
+            <option value="b.tech CSE">B.Tech CSE</option>
+            <option value="b.tech ECE">B.Tech ECE</option>
+            <option value="b.tech AI/ML">B.Tech AI/ML</option>
+            <option value="b.tech DS">B.Tech DS</option>
+            <option value="b.tech MECH">B.Tech MECH</option>
+            <option value="b.tech CIVIL">B.Tech CIVIL</option>
+        </select>
+        <br><br>
+        <label for="102">Statement:</label>
+        <br>
+        <textarea name="feedback" id="" cols="50" rows="3"></textarea>
+        <br><br>
+        <button type="submit">Apply</button> 
+        </fieldset>
+    </form>
+    </main>
+    <br>
+    <footer style="background-color: rgb(22, 22, 114); color: white;" width="10">
+        <center>&copy; 2026 ABC College</center>
+    </footer>
+</body>
+</html>
